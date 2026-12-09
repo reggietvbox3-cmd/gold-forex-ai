@@ -11,6 +11,7 @@ fullscreen = 0
 android.permissions = INTERNET,POST_NOTIFICATIONS
 android.api = 35
 android.minapi = 23
+android.build_tools_version = 35.0.0
 android.archs = arm64-v8a
 android.allow_backup = False
 android.accept_sdk_license = True
